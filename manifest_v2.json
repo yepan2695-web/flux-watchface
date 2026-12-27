@@ -1,0 +1,49 @@
+{
+  "item": {
+    "id": "979861924193",
+    "restype": "watchface",
+    "name": "流转",
+    "description": "颜色从屏幕底部升起，每分钟升满一次。换分时数字重新排列，整点显示放大的小时。长按表盘可选西式或天城数字，支持八组固定双色和自动轮色。统一 24 小时制，息屏以双色轮廓显示时分。\n\n个人手环适配设计，参考 Apple Watch 原生 Flux 表盘，非官方联名。相关权利归属权利人，与 Apple、AstroBox、小米均无官方合作关系。\n\n适配小米手环 10、11（标准版及 NFC 版），作者确认四款机型均已实测。购买后绑定对应的爱发电账号即可安装。",
+    "preview": [
+      "media/01.gif",
+      "media/02.gif",
+      "media/03.webp",
+      "media/04.webp",
+      "media/05-ip-notice.webp"
+    ],
+    "icon": "media/icon.webp",
+    "cover": "media/cover.webp",
+    "author": [
+      {
+        "name": "ymuye61",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "1.1.4",
+      "file_name": "downloads/flux.bin",
+      "versionCode": 65796
+    },
+    "xmb10nfc": {
+      "version": "1.1.4",
+      "file_name": "downloads/flux.bin",
+      "versionCode": 65796
+    },
+    "xmb11": {
+      "version": "1.1.4",
+      "file_name": "downloads/flux.bin",
+      "versionCode": 65796
+    },
+    "xmb11nfc": {
+      "version": "1.1.4",
+      "file_name": "downloads/flux.bin",
+      "versionCode": 65796
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
