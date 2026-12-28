@@ -3,16 +3,19 @@
     "id": "979861924193",
     "restype": "watchface",
     "name": "流转",
-    "description": "颜色从屏幕底部升起，每分钟升满一次。换分时数字重新排列，整点显示放大的小时。长按表盘可选西式或天城数字，支持八组固定双色和自动轮色。统一 24 小时制，息屏以双色轮廓显示时分。\n\n个人手环适配设计，参考 Apple Watch 原生 Flux 表盘，非官方联名。相关权利归属权利人，与 Apple、AstroBox、小米均无官方合作关系。\n\n适配小米手环 10、11（标准版及 NFC 版），作者确认四款机型均已实测。购买后绑定对应的爱发电账号即可安装。",
+    "description": "颜色从屏幕底部升起，每分钟升满一次。换分时数字重新排列，整点显示放大的小时。长按表盘可选西式或天城数字，支持八组固定双色和自动轮色。统一 24 小时制，息屏以双色轮廓显示时分。\n\n**三种屏形 · 七款设备**\n- 小米手环 10 / 11（标准版及 NFC 版）：212 × 520，保留原胶囊屏设计。\n- 小米手环 9 Pro / 10 Pro：336 × 480，按宽屏重新调整数字比例、字距与留白，两个机型采用独立安装包。\n- REDMI Watch 6：432 × 514，针对圆角方屏重新编排字形与过渡，保留逐秒升色、整点放大和息屏轮廓。\n\n原有四款手环由作者确认已实测。新增三款已通过独立成包回读、数字安全区、换分动效及息屏模拟检查，真机刷新、兼容性及表现以实际设备和固件为准。请严格选择对应机型安装，不混装两个 Pro 包。\n\n个人适配设计，参考 Apple Watch 原生 Flux 表盘，非官方联名。相关权利归属权利人，与 Apple、AstroBox、小米均无官方合作关系。购买后绑定对应的爱发电账号即可安装。",
     "preview": [
       "media/01.gif",
       "media/02.gif",
-      "media/03.webp",
-      "media/04.webp",
-      "media/05-ip-notice.webp"
+      "media/01-Band9Pro-逐秒升色.webp",
+      "media/02-Band10Pro-逐秒升色.webp",
+      "media/03-REDMI-Watch-6-逐秒升色.webp",
+      "media/04-八组双色 · 三种屏形.webp",
+      "media/05-双色息屏 · 三种屏形.webp",
+      "media/06-ip-notice.webp"
     ],
     "icon": "media/icon.webp",
-    "cover": "media/流转 · 复审封面-大字.webp",
+    "cover": "media/流转 · 三种屏形-原版大字封面.webp",
     "author": [
       {
         "name": "ymuye61",
@@ -51,6 +54,21 @@
     "xmb11nfc": {
       "version": "1.1.4",
       "file_name": "downloads/flux.bin",
+      "versionCode": 65796
+    },
+    "xmrw6": {
+      "version": "1.1.4",
+      "file_name": "downloads/流转-Flux-REDMI-Watch-6.bin",
+      "versionCode": 65796
+    },
+    "xmb10p": {
+      "version": "1.1.4",
+      "file_name": "downloads/流转-Flux-Band10Pro.bin",
+      "versionCode": 65796
+    },
+    "xmb9p": {
+      "version": "1.1.4",
+      "file_name": "downloads/流转-Flux-Band9Pro.bin",
       "versionCode": 65796
     }
   },
